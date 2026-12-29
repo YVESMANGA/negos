@@ -241,6 +241,40 @@ export const immoData = [
       videos: [],
     },
   },
+
+  {
+    id: 15,
+    slug: "standing-meuble-almadies",
+    title: "Standing meuble - Almadies",
+    price: "95 000 FCFA",
+    type: "Location",
+    location: "Almadies",
+    description:
+      "F4 standing meuble  avec une vie sur mer  Niveau 5eme avec oiscine  Accesible ,securise H24 . Commodites : salle de sport ,piscine",
+    area: "",
+    rooms: 14,
+    media: {
+      images: ["/sm.jpeg", "/sm2.jpeg", "/sm3.jpeg", "/sm4.jpeg", "/sm5.jpeg"],
+      videos: ["/smv.mp4", "/smv2.mp4", "/smv3.mp4", "/smv4.mp4", "/smv5.mp4"],
+    },
+  },
+
+  {
+    id: 16,
+    slug: "coeur-virage",
+    title: "Coeur Virage",
+    price: "65 000 FCFA",
+    type: "Location",
+    location: "Virage",
+    description:
+      "F4 meuble originale. Au coeur de virage ",
+    area: "",
+    rooms: 14,
+    media: {
+      images: ["/virage.jpeg", "/virage2.jpeg", "/virage3.jpeg", "/virage4.jpeg", "/virage5.jpeg","/virage6.jpeg"],
+      videos: ["/viragev.mp4"],
+    },
+  },
 ];
 
 // Données Automobiles
@@ -287,6 +321,21 @@ export const autoData = [
     km: "12 000 km",
     media: {
       images: ["/ford.jpeg", "/ford2.jpeg", "/ford3.jpeg", "/ford4.jpeg", "/ford5.jpeg", "/ford6.jpeg", "/ford7.jpeg", "/ford8.jpeg", "/ford9.jpeg"],
+      videos: "",
+    },
+  },
+
+  {
+    id: 4,
+    slug: "bmw-x3-xdrive-2019",
+    title: "BMW X3 XDRIVE 2019",
+    price: "15 000 000 FCFA",
+    type: "Vente",
+    description: "AUTOMATIQUE ESSENCE INTERIEUR CUIR GRAND ECRAN CAMÉRA DE RECUL 101.000 KM. VERSION 4X4 CLIMATISATION BIZONE CLÉ 🔑 LETSGO DEJÀ DEDOUANÉ CLEAN TITLE TOIT OUVRANT FULL OPTIONS",
+    fuel: "Essence",
+    km: "101 000 km",
+    media: {
+      images: ["/bmw.jpeg", "/bmw2.jpeg", "/bmw3.jpeg", "/bmw4.jpeg", "/bmw5.jpeg", "/bmw6.jpeg", "/bmw7.jpeg", "/bmw8.jpeg", "/bmw9.jpeg", "/bmw10.jpeg", "/bmw11.jpeg", "/bmw12.jpeg"],
       videos: "",
     },
   },
